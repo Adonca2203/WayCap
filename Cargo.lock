@@ -2893,8 +2893,6 @@ dependencies = [
 [[package]]
 name = "waycap-rs"
 version = "3.0.1"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "b162776378a76191e799b18d5b91c0aa8374f5d9449b0a2f26d13e4bfe08a301"
 dependencies = [
  "ash",
  "bytemuck",
